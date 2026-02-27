@@ -1,0 +1,82 @@
+body {
+    background: linear-gradient(to right, #7C4C53, #80856D);
+    height: 100vh;
+}
+
+.chrono {
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+h1 {
+    font-size: 80px;
+}
+
+.compteur {
+    background-color: #363B48;
+    width: 30vw;
+    height: 50vh;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    overflow: auto;
+}
+
+.compteur p {
+    color: rgb(185, 183, 183);
+    font-size: 60px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.compteur input {
+    width: 150px;
+    padding: 10px;
+    background-color: #939597;
+    border-radius: 10px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+}
+
+.compteur input:hover {
+    background-color: #b5b7b9;
+}
+
+#list_lap {
+    /* border: 3px solid red; */
+    width: 80%;
+    max-height: 100px;
+    color: white;
+    text-align: center;
+    list-style-type: none;
+    font-size: 40px;
+    padding-right: 30px;
+}
+
+@media (max-width:786px) {
+    body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .chrono {
+        height: 60vh;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    .compteur {
+        width: 80vw
+    }
+
+}
